@@ -1,4 +1,4 @@
-# IST 110 Discussions   
+# [IST 110 Discussions](https://github.com/Jayy2026/IST-110-Discussions/tree/main/IST%20110%20Discussions)     
 
 
 This repository contains the discussions files for my IST 110 learning portfolio, organized by lesson. 
